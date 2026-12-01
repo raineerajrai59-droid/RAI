@@ -1,0 +1,14 @@
+﻿# Secrets & API Keys
+.env
+**/.env
+*.env
+local.properties
+
+# Node / Backend
+**/node_modules/
+
+# Android Build & Heavy Files
+**/build/
+**/.gradle/
+*.apk
+*.aab

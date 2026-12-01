@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAI</string>
+    <string name="app_full_name">Recognizing Artificial Influence</string>
+    <string name="app_tagline">Your Mind. Your Decisions. Your Control.</string>
+    <string name="notification_service_label">RAI Notification Awareness (Optional)</string>
+</resources>
